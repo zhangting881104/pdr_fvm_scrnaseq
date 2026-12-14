@@ -1,0 +1,10 @@
+gene,category,evidence,drug_or_intervention
+ACTA2,Cytoskeleton,log2FC=2.42,Experimental; myofibroblast marker
+AEBP1,Transcription factor,log2FC=2.49,siAEBP1 (experimental; PMID 37917183)
+CCL2,Chemokine,r=0.319,Bindarit (CCL2 synthesis inhibitor)
+COL3A1,ECM,log2FC=2.10,Experimental
+IGFBP3,Binding protein,r=0.215,Experimental
+LUM,Proteoglycan,log2FC=3.75,Experimental; ECM assembly
+MMP9,Protease,log2FC=6.59; r=-0.256,Marimastat (MMP inhibitor)
+THBS2,Matricellular,log2FC=3.18,Experimental
+TIMP3,Protease inhibitor,log2FC=2.05,Experimental; ECM remodeling

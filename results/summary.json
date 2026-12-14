@@ -1,0 +1,47 @@
+{
+  "dataset": "GSE245561",
+  "samples": [
+    "GSM7845000",
+    "GSM7845001",
+    "GSM7845002",
+    "GSM7845003"
+  ],
+  "cells_raw": 9928,
+  "cells_qc": 8771,
+  "clusters": 19,
+  "cell_types": 6,
+  "stromal_cells": 3628,
+  "stromal_subclusters": 9,
+  "celltype_fraction_pct": {
+    "Macrophage": 26.74,
+    "Endothelial": 23.93,
+    "Pericyte": 20.45,
+    "Myofibroblast": 10.88,
+    "Fibroblast": 10.33,
+    "T_cell": 7.67
+  },
+  "pseudotime_top": {
+    "EFEMP1": 0.416,
+    "SFRP4": 0.339,
+    "MMP9": -0.256
+  },
+  "candidate_targets": [
+    "ACTA2",
+    "AEBP1",
+    "CCL2",
+    "COL3A1",
+    "IGFBP3",
+    "LUM",
+    "MMP9",
+    "THBS2",
+    "TIMP3"
+  ],
+  "top_ligand_receptor": {
+    "ligand": "MIF",
+    "receptor": "CD74",
+    "sender": "Pericyte",
+    "receiver": "Macrophage",
+    "score": 6.31
+  },
+  "note": "Reconstructed from manuscript tables after workspace reset; raw matrices not retained in repo."
+}

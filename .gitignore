@@ -1,0 +1,26 @@
+# Raw data and large intermediate objects (download separately)
+samples/
+samples_dl/
+raw/
+parts/
+data/*
+!data/.gitkeep
+*.h5ad
+*.tar
+*.gz
+
+# Cache / temp
+numba_cache/
+__pycache__/
+*.pyc
+tmp/
+*.log
+
+# Single-sample exploratory results (superseded)
+results_single_sample/
+
+# Local environment / editor
+.venv/
+env/
+.vscode/
+.DS_Store

@@ -1,0 +1,40 @@
+gene,category,drug_or_intervention,evidence_note
+AEBP1,transcription_factor,siAEBP1 (experimental),PDR fibrovascular membrane scRNA + HRP siRNA (PMID 37917183)
+TGFBR1,kinase,galunisertib / SB-431542,TGF-beta type I receptor inhibitor; broad antifibrotic evidence
+TGFBR2,kinase,antisense / ligand trap,TGF-beta type II receptor
+SMAD3,transcription_factor,SIS3 (experimental),Smad3-specific inhibitor
+CTGF,matricellular,pamrevlumab,Anti-CTGF monoclonal antibody in fibrosis trials
+LOX,enzyme,beta-aminopropionitrile,Lysyl oxidase inhibitor
+LOXL2,enzyme,simtuzumab,Anti-LOXL2 antibody; fibrosis trials
+FAP,enzyme,talabostat / FAP-CAR-T,Fibroblast activation protein targeted approaches
+PDGFRB,kinase,imatinib / nintedanib,PDGFR inhibitor; nintedanib approved for IPF
+ROCK1,kinase,fasudil,Rho kinase inhibitor
+ROCK2,kinase,fasudil / ripasudil,Rho kinase inhibitor; ripasudil approved for glaucoma in Japan
+JAK2,kinase,ruxolitinib,JAK inhibitor with antifibrotic effects
+STAT3,transcription_factor,napabucasin (experimental),STAT3 inhibition reduces fibrosis
+CCL2,chemokine,bindarit,CCL2 synthesis inhibitor
+CCR2,receptor,RS504393 (experimental),CCR2 antagonist
+SPP1,matricellular,anti-SPP1 antibody (experimental),Osteopontin implicated in angiogenesis/fibrosis
+ITGAV,integrin,cilengitide (experimental),Alpha-v integrin inhibitor
+VEGFA,growth_factor,bevacizumab / ranibizumab / aflibercept,Anti-VEGF therapy established in retinal disease
+ANGPT2,growth_factor,nesvacumab (experimental),Angiopoietin-2 inhibitor
+ESM1,growth_factor,experimental,Endothelial cell-specific molecule 1
+IGFBP3,binding_protein,experimental,IGF binding protein 3
+MMP2,protease,marimastat,MMP inhibitor
+MMP9,protease,marimastat,MMP inhibitor
+ELAVL1,RNA_binding,experimental,HuR inhibitor in development
+MTOR,kinase,sirolimus / everolimus,mTOR inhibitor
+ACE2,enzyme,Ang-(1-7) / recombinant ACE2,RAAS modulation
+THBS2,matricellular,experimental,Thrombospondin-2
+CTHRC1,matricellular,experimental,Collagen triple helix repeat containing 1
+MFAP5,matricellular,experimental,Microfibril associated protein 5
+LUM,proteoglycan,experimental,Lumican
+FN1,matrix,experimental,Fibronectin targeting
+COL1A1,matrix,experimental,Collagen type I
+COL1A2,matrix,experimental,Collagen type I alpha 2 chain; fibrosis marker
+COL3A1,matrix,experimental,Collagen type III
+TIMP3,protease_inhibitor,experimental,TIMP metallopeptidase inhibitor 3; ECM remodeling
+DDR2,kinase,dasatinib (experimental),Discoidin domain receptor 2; collagen-responsive kinase
+PRKG1,kinase,cGMP analogs (experimental),cGMP-dependent protein kinase; vascular/fibrosis modulation
+ACTA2,cytoskeleton,experimental,Alpha-smooth muscle actin
+TAGLN,cytoskeleton,experimental,Transgelin
