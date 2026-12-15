@@ -1,10 +1,10 @@
-gene,category,evidence,drug_or_intervention
-ACTA2,Cytoskeleton,log2FC=2.42,Experimental; myofibroblast marker
-AEBP1,Transcription factor,log2FC=2.49,siAEBP1 (experimental; PMID 37917183)
-CCL2,Chemokine,r=0.319,Bindarit (CCL2 synthesis inhibitor)
-COL3A1,ECM,log2FC=2.10,Experimental
-IGFBP3,Binding protein,r=0.215,Experimental
-LUM,Proteoglycan,log2FC=3.75,Experimental; ECM assembly
-MMP9,Protease,log2FC=6.59; r=-0.256,Marimastat (MMP inhibitor)
-THBS2,Matricellular,log2FC=3.18,Experimental
-TIMP3,Protease inhibitor,log2FC=2.05,Experimental; ECM remodeling
+gene,category,drug_or_intervention,evidence_note,in_pseudotime,log2FC_stromal,corr_pseudotime
+AEBP1,transcription_factor,siAEBP1 (experimental),PDR fibrovascular membrane scRNA + HRP siRNA (PMID 37917183),False,2.4893882274627686,
+CCL2,chemokine,bindarit,CCL2 synthesis inhibitor,False,,0.3190927425090259
+IGFBP3,binding_protein,experimental,IGF binding protein 3,False,,0.21503561257401457
+MMP9,protease,marimastat,MMP inhibitor,True,6.585617542266846,-0.2562341634769936
+THBS2,matricellular,experimental,Thrombospondin-2,False,3.1844887733459473,
+LUM,proteoglycan,experimental,Lumican,False,3.754098415374756,
+COL3A1,matrix,experimental,Collagen type III,False,2.1010148525238037,
+TIMP3,protease_inhibitor,experimental,TIMP metallopeptidase inhibitor 3; ECM remodeling,False,2.051267385482788,
+ACTA2,cytoskeleton,experimental,Alpha-smooth muscle actin,False,2.4225969314575195,
