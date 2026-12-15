@@ -69,9 +69,13 @@ The script writes all outputs into `results/` (overwriting the committed copies)
 
 - `results/summary.json` — QC metrics, cell counts, pseudotime root, candidate targets
 - `results/celltype_fraction.csv` — proportions of the six cell classes
-- `results/pseudotime_genes.csv` — genes correlated with fibrotic pseudotime
 - `results/candidate_targets.csv` — prioritized anti-fibrotic candidates with druggability
+- `results/pseudotime_genes.csv` — genes correlated with fibrotic pseudotime
 - `results/ligand_receptor_scores.csv` — sender→receiver communication scores
+- `results/cluster_counts.csv` — cell counts per Leiden cluster
+- `results/cluster_marker_scores.csv` — marker-module scores per cluster
+- `results/cluster_markers.csv` — top DE marker genes per cluster
+- `results/stromal_markers.csv` — marker genes across stromal subclusters
 - `results/figures/fig1`–`fig5` — UMAP atlas, sample origin, marker dot plot, module scores, stromal pseudotime
 
 ## Headline results
